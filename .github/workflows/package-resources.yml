@@ -1,0 +1,41 @@
+name: Package ZhiOps Resources
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/*.sh'
+      - 'scripts/data.yaml'
+      - 'vllm-recipes/*.sh'
+      - 'vllm-recipes/data.yaml'
+      - 'featured-models/data.yaml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Package resource archives and version markers
+        run: |
+          set -euo pipefail
+          ver=$(date +%s)
+          for dir in scripts vllm-recipes; do
+            tmp=$(mktemp -d)
+            mkdir -p "$tmp/$dir/sh"
+            cp "$dir/"*.sh "$tmp/$dir/sh/"
+            COPYFILE_DISABLE=1 tar -czf "$dir/$dir.tar.gz" -C "$tmp" "$dir"
+            printf '%s' "$ver" > "$dir/version.txt"
+            rm -rf "$tmp"
+          done
+          printf '%s' "$ver" > featured-models/version.txt
+      - name: Commit updated packages
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add scripts/scripts.tar.gz scripts/version.txt vllm-recipes/vllm-recipes.tar.gz vllm-recipes/version.txt featured-models/version.txt
+          git diff --cached --quiet || git commit -m "chore: package resource archives"
+          git push

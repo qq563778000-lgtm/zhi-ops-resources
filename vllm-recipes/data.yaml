@@ -1,0 +1,257 @@
+recipes:
+  - key: run-qwen3.6-35b-a3b-nvfp4-on-1-gb10
+    sort: 10
+    name: "Qwen3.6-35B-A3B-NVFP4 (1 × GB10)"
+    imageType: nvidia
+    model: "Qwen/Qwen3.6-35B-A3B-NVFP4"
+    description:
+      en: "Qwen3.6-35B-A3B-NVFP4 MoE model with 35B total and 3B active parameters on a single GB10"
+      es-es: "Modelo MoE Qwen3.6-35B-A3B-NVFP4 con 35B parámetros totales y 3B activos en una única GB10"
+      ja: "35B 総パラメータ・3B アクティブの MoE モデル Qwen3.6-35B-A3B-NVFP4 を単一の GB10 で実行"
+      ko: "35B 전체 · 3B 활성 파라미터의 MoE 모델 Qwen3.6-35B-A3B-NVFP4를 단일 GB10에서 실행"
+      ms: "Model MoE Qwen3.6-35B-A3B-NVFP4 dengan 35B parameter keseluruhan dan 3B aktif pada satu GB10"
+      pt-br: "Modelo MoE Qwen3.6-35B-A3B-NVFP4 com 35B parâmetros totais e 3B ativos em uma única GB10"
+      ru: "MoE-модель Qwen3.6-35B-A3B-NVFP4 с 35B общих и 3B активных параметров на одном GB10"
+      tr: "35B toplam ve 3B aktif parametreli MoE modeli Qwen3.6-35B-A3B-NVFP4'yi tek bir GB10 üzerinde çalıştır"
+      zh-hant: "在單張 GB10 上執行 Qwen3.6-35B-A3B-NVFP4 MoE 模型（35B 總參數、3B 啟動參數）"
+      zh: "在单张 GB10 上运行 Qwen3.6-35B-A3B-NVFP4 MoE 模型（35B 总参数、3B 激活参数）"
+  - key: run-qwen4-35b-a3b-fp8-on-1-gb10
+    sort: 14
+    name: "Qwen4-35B-A3B-FP8 (1 × GB10)"
+    imageType: nvidia
+    model: "Qwen/Qwen4-35B-A3B-FP8"
+    description:
+      en: "Run the Qwen4-35B-A3B-FP8 MoE model on a single GB10 (35B backbone parameters, 3B active per token)"
+      es-es: "Ejecuta el modelo MoE Qwen4-35B-A3B-FP8 en un solo GB10 (35 mil millones de parámetros en la red principal, 3 mil millones activos por token)"
+      ja: "単一の GB10 で Qwen4-35B-A3B-FP8 MoE モデルを実行（バックボーンは350億パラメータ、トークンごとに30億がアクティブ）"
+      ko: "단일 GB10에서 Qwen4-35B-A3B-FP8 MoE 모델 실행(백본 파라미터 350억 개, 토큰당 30억 개 활성화)"
+      ms: "Jalankan model MoE Qwen4-35B-A3B-FP8 pada satu GB10 (35 bilion parameter dalam rangkaian utama, 3 bilion aktif bagi setiap token)"
+      pt-br: "Execute o modelo MoE Qwen4-35B-A3B-FP8 em um único GB10 (35 bilhões de parâmetros na rede principal, 3 bilhões ativos por token)"
+      ru: "Запуск MoE-модели Qwen4-35B-A3B-FP8 на одном GB10 (35 млрд параметров в основной сети, 3 млрд активны для каждого токена)"
+      tr: "Qwen4-35B-A3B-FP8 MoE modelini tek bir GB10 üzerinde çalıştırır (ana ağda 35 milyar parametre, token başına 3 milyar etkin parametre)"
+      zh-hant: "在單台 GB10 上執行 Qwen4-35B-A3B-FP8 MoE 模型（35B 主幹參數，每個 token 啟用 3B 參數）"
+      zh: "在单台 GB10 上运行 Qwen4-35B-A3B-FP8 MoE 模型（35B 主干参数，每个 token 激活 3B 参数）"
+  - key: run-qwen4-35b-a3b-nvfp4-on-1-gb10
+    sort: 15
+    name: "Qwen4-35B-A3B-NVFP4 (1 × GB10)"
+    imageType: nvidia
+    model: "RadixArk/Qwen4-35B-A3B-NVFP4"
+    description:
+      en: "Run Qwen4-35B-A3B on a single GB10 with NVFP4 routed expert weights, an FP8 KV cache and up to 16 concurrent sequences"
+      es-es: "Ejecuta Qwen4-35B-A3B en un solo GB10 con pesos de los expertos enrutados en NVFP4, caché KV en FP8 y hasta 16 secuencias simultáneas"
+      ja: "単一の GB10 で Qwen4-35B-A3B を実行。ルーティング対象のエキスパートの重みに NVFP4、KV キャッシュに FP8 を使用し、最大 16 シーケンスを同時処理"
+      ko: "단일 GB10에서 라우팅된 전문가의 NVFP4 가중치와 FP8 KV 캐시로 Qwen4-35B-A3B를 실행하고 최대 16개 시퀀스를 동시에 처리"
+      ms: "Jalankan Qwen4-35B-A3B pada satu GB10 dengan pemberat NVFP4 untuk pakar terhala, cache KV FP8 dan sehingga 16 jujukan serentak"
+      pt-br: "Execute o Qwen4-35B-A3B em um único GB10 com pesos dos especialistas roteados em NVFP4, cache KV em FP8 e até 16 sequências simultâneas"
+      ru: "Запуск Qwen4-35B-A3B на одном GB10 с весами маршрутизируемых экспертов в NVFP4, KV-кешем FP8 и одновременной обработкой до 16 последовательностей"
+      tr: "Qwen4-35B-A3B modelini tek bir GB10 üzerinde yönlendirilen uzmanların NVFP4 ağırlıkları ve FP8 KV önbelleğiyle çalıştırır ve aynı anda en fazla 16 dizi işler"
+      zh-hant: "在單台 GB10 上執行 Qwen4-35B-A3B，路由專家權重採用 NVFP4，KV 快取採用 FP8，最多同時處理 16 個序列"
+      zh: "在单台 GB10 上运行 Qwen4-35B-A3B，路由专家权重采用 NVFP4，KV 缓存采用 FP8，最多同时处理 16 个序列"
+  - key: run-qwen4-35b-a3b-fp8-on-1-rtx-pro-5000-72g
+    sort: 16
+    name: "Qwen4-35B-A3B-FP8 (1 × RTX PRO 5000 72G)"
+    imageType: nvidia
+    model: "Qwen/Qwen4-35B-A3B-FP8"
+    description:
+      en: "Run Qwen4-35B-A3B-FP8 on one RTX PRO 5000 72G GPU with an NVFP4 KV cache and 3-token MTP speculative decoding"
+      es-es: "Ejecuta Qwen4-35B-A3B-FP8 en una RTX PRO 5000 de 72G con caché KV en NVFP4 y decodificación especulativa MTP de 3 tokens"
+      ja: "1 枚の RTX PRO 5000 72G で Qwen4-35B-A3B-FP8 を実行。NVFP4 の KV キャッシュと 3 トークンの MTP 投機的デコーディングを使用"
+      ko: "RTX PRO 5000 72G 한 장에서 NVFP4 KV 캐시와 3토큰 MTP 추측 디코딩으로 Qwen4-35B-A3B-FP8 실행"
+      ms: "Jalankan Qwen4-35B-A3B-FP8 pada satu GPU RTX PRO 5000 72G dengan cache KV NVFP4 dan penyahkodan spekulatif MTP 3 token"
+      pt-br: "Execute o Qwen4-35B-A3B-FP8 em uma RTX PRO 5000 de 72G com cache KV em NVFP4 e decodificação especulativa MTP de 3 tokens"
+      ru: "Запуск Qwen4-35B-A3B-FP8 на одной RTX PRO 5000 72G с KV-кешем NVFP4 и спекулятивным декодированием MTP на 3 токена"
+      tr: "Qwen4-35B-A3B-FP8 modelini tek bir RTX PRO 5000 72G üzerinde NVFP4 KV önbelleği ve 3 tokenlık MTP spekülatif kod çözme ile çalıştırır"
+      zh-hant: "在單張 RTX PRO 5000 72G 上執行 Qwen4-35B-A3B-FP8，使用 NVFP4 KV 快取，啟用 3-token MTP 投機解碼"
+      zh: "在单张 RTX PRO 5000 72G 上运行 Qwen4-35B-A3B-FP8，使用 NVFP4 KV 缓存，启用 3-token MTP 投机解码"
+  - key: run-qwen3.8-flash-next-nvfp4-on-2-rtx-pro-5000-72g
+    sort: 20
+    name: "Qwen3.8-Flash-Next-NVFP4 (2 × RTX PRO 5000 72G)"
+    imageType: nvidia
+    model: "nvidia/Qwen3.8-Flash-Next-NVFP4"
+    description:
+      en: "Qwen3.8-Flash-Next-NVFP4 MoE model with 125B total and 6B active parameters on two RTX PRO 5000 72G GPUs"
+      es-es: "Modelo MoE Qwen3.8-Flash-Next-NVFP4 con 125B parámetros totales y 6B activos en dos GPU RTX PRO 5000 de 72G"
+      ja: "125B 総パラメータ・6B アクティブの MoE モデル Qwen3.8-Flash-Next-NVFP4 を 2 基の RTX PRO 5000 72G で実行"
+      ko: "125B 전체 · 6B 활성 파라미터의 MoE 모델 Qwen3.8-Flash-Next-NVFP4를 RTX PRO 5000 72G 2장에서 실행"
+      ms: "Model MoE Qwen3.8-Flash-Next-NVFP4 dengan 125B parameter keseluruhan dan 6B aktif pada dua RTX PRO 5000 72G"
+      pt-br: "Modelo MoE Qwen3.8-Flash-Next-NVFP4 com 125B parâmetros totais e 6B ativos em duas RTX PRO 5000 de 72G"
+      ru: "MoE-модель Qwen3.8-Flash-Next-NVFP4 с 125B общих и 6B активных параметров на двух RTX PRO 5000 72G"
+      tr: "125B toplam ve 6B aktif parametreli MoE modeli Qwen3.8-Flash-Next-NVFP4'yi iki adet RTX PRO 5000 72G üzerinde çalıştır"
+      zh-hant: "在兩張 RTX PRO 5000 72G 上執行 Qwen3.8-Flash-Next-NVFP4 MoE 模型（125B 總參數、6B 啟動參數）"
+      zh: "在两张 RTX PRO 5000 72G 上运行 Qwen3.8-Flash-Next-NVFP4 MoE 模型（125B 总参数、6B 激活参数）"
+  - key: run-deepseek-v4.1-flash-1017-512k-on-8-rtx-pro-5000-72g
+    sort: 30
+    name: "DeepSeek-V4.1-Flash-1017 (512K context, 8 × RTX PRO 5000 72G)"
+    imageType: nvidia
+    model: "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    description:
+      en: "Run DeepSeek-V4.1-Flash-1017 in official FP4+FP8 mixed precision on eight RTX PRO 5000 72G GPUs with 512K context, no Engram CPU offload and no speculative decoding"
+      es-es: "Ejecuta DeepSeek-V4.1-Flash-1017 con precisión mixta FP4+FP8 oficial en ocho GPU RTX PRO 5000 de 72G, contexto de 512K, sin descarga de Engram a CPU ni decodificación especulativa"
+      ja: "8 基の RTX PRO 5000 72G で公式 FP4+FP8 混合精度の DeepSeek-V4.1-Flash-1017 を実行。512K コンテキスト、Engram の CPU オフロードなし、投機的デコーディングなし"
+      ko: "RTX PRO 5000 72G 8장에서 공식 FP4+FP8 혼합 정밀도 DeepSeek-V4.1-Flash-1017 실행. 512K 컨텍스트, Engram CPU 오프로딩 및 추측 디코딩 비활성화"
+      ms: "Jalankan DeepSeek-V4.1-Flash-1017 dalam ketepatan campuran FP4+FP8 rasmi pada lapan RTX PRO 5000 72G dengan konteks 512K, tanpa pemindahan Engram ke CPU atau penyahkodan spekulatif"
+      pt-br: "Execute DeepSeek-V4.1-Flash-1017 com precisão mista FP4+FP8 oficial em oito RTX PRO 5000 de 72G, contexto de 512K, sem descarregamento de Engram para CPU nem decodificação especulativa"
+      ru: "Запуск DeepSeek-V4.1-Flash-1017 с официальной смешанной точностью FP4+FP8 на восьми RTX PRO 5000 72G: контекст 512K, без выгрузки Engram в CPU и спекулятивного декодирования"
+      tr: "DeepSeek-V4.1-Flash-1017'yi sekiz adet RTX PRO 5000 72G üzerinde resmi FP4+FP8 karma hassasiyet ve 512K bağlam ile, Engram CPU aktarımı ve spekülatif kod çözme olmadan çalıştır"
+      zh-hant: "在八張 RTX PRO 5000 72G 上以官方 FP4+FP8 混合精度執行 DeepSeek-V4.1-Flash-1017，512K 上下文，Engram 不卸載至 CPU，不啟用投機解碼"
+      zh: "在八张 RTX PRO 5000 72G 上以官方 FP4+FP8 混合精度运行 DeepSeek-V4.1-Flash-1017，512K 上下文，Engram 不卸载至 CPU，不开启投机解码"
+  - key: run-deepseek-v4.1-flash-1017-1m-dspark-on-8-rtx-pro-5000-72g
+    sort: 40
+    name: "DeepSeek-V4.1-Flash-1017 (1M context, DSpark, 8 × RTX PRO 5000 72G)"
+    imageType: nvidia
+    model: "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    description:
+      en: "Run DeepSeek-V4.1-Flash-1017 in official FP4+FP8 mixed precision on eight RTX PRO 5000 72G GPUs with 1M context, Engram CPU offload and DSpark speculative decoding"
+      es-es: "Ejecuta DeepSeek-V4.1-Flash-1017 con precisión mixta FP4+FP8 oficial en ocho GPU RTX PRO 5000 de 72G, contexto de 1M, descarga de Engram a CPU y decodificación especulativa DSpark"
+      ja: "8 基の RTX PRO 5000 72G で公式 FP4+FP8 混合精度の DeepSeek-V4.1-Flash-1017 を実行。1M コンテキスト、Engram の CPU オフロードと DSpark 投機的デコーディングを有効化"
+      ko: "RTX PRO 5000 72G 8장에서 공식 FP4+FP8 혼합 정밀도 DeepSeek-V4.1-Flash-1017 실행. 1M 컨텍스트, Engram CPU 오프로딩 및 DSpark 추측 디코딩 활성화"
+      ms: "Jalankan DeepSeek-V4.1-Flash-1017 dalam ketepatan campuran FP4+FP8 rasmi pada lapan RTX PRO 5000 72G dengan konteks 1M, pemindahan Engram ke CPU dan penyahkodan spekulatif DSpark"
+      pt-br: "Execute DeepSeek-V4.1-Flash-1017 com precisão mista FP4+FP8 oficial em oito RTX PRO 5000 de 72G, contexto de 1M, descarregamento de Engram para CPU e decodificação especulativa DSpark"
+      ru: "Запуск DeepSeek-V4.1-Flash-1017 с официальной смешанной точностью FP4+FP8 на восьми RTX PRO 5000 72G: контекст 1M, выгрузка Engram в CPU и спекулятивное декодирование DSpark"
+      tr: "DeepSeek-V4.1-Flash-1017'yi sekiz adet RTX PRO 5000 72G üzerinde resmi FP4+FP8 karma hassasiyet, 1M bağlam, Engram CPU aktarımı ve DSpark spekülatif kod çözme ile çalıştır"
+      zh-hant: "在八張 RTX PRO 5000 72G 上以官方 FP4+FP8 混合精度執行 DeepSeek-V4.1-Flash-1017，1M 上下文，啟用 Engram CPU 卸載及 DSpark 投機解碼"
+      zh: "在八张 RTX PRO 5000 72G 上以官方 FP4+FP8 混合精度运行 DeepSeek-V4.1-Flash-1017，1M 上下文，启用 Engram CPU 卸载及 DSpark 投机解码"
+  - key: run-qwen3.8-27b-fp8-on-1-rtx-pro-5000-72g
+    sort: 50
+    name: "Qwen3.8-27B-FP8 (1 × RTX PRO 5000 72G, GPU 0)"
+    imageType: nvidia
+    model: "Qwen/Qwen3.8-27B-FP8"
+    description:
+      en: "Qwen3.8-27B-FP8 dense model with 27B parameters on GPU 0 of a dual RTX PRO 5000 72G host"
+      es-es: "Modelo denso Qwen3.8-27B-FP8 con 27B parámetros en la GPU 0 de un equipo con dos RTX PRO 5000 de 72G"
+      ja: "27B パラメータの Dense モデル Qwen3.8-27B-FP8 を、RTX PRO 5000 72G を 2 基搭載したマシンの GPU 0 で実行"
+      ko: "27B 파라미터의 Dense 모델 Qwen3.8-27B-FP8를 RTX PRO 5000 72G 2장 구성에서 GPU 0에서 실행"
+      ms: "Model padat Qwen3.8-27B-FP8 dengan 27B parameter pada GPU 0 dalam hos dua RTX PRO 5000 72G"
+      pt-br: "Modelo denso Qwen3.8-27B-FP8 com 27B parâmetros na GPU 0 de um host com duas RTX PRO 5000 de 72G"
+      ru: "Плотная модель Qwen3.8-27B-FP8 с 27B параметров на GPU 0 в конфигурации с двумя RTX PRO 5000 72G"
+      tr: "27B parametreli yoğun model Qwen3.8-27B-FP8'yi iki RTX PRO 5000 72G bulunan sistemde GPU 0 üzerinde çalıştır"
+      zh-hant: "在雙 RTX PRO 5000 72G 主機的 GPU 0 上執行 Qwen3.8-27B-FP8 稠密模型（27B 參數）"
+      zh: "在双 RTX PRO 5000 72G 主机的 GPU 0 上运行 Qwen3.8-27B-FP8 稠密模型（27B 参数）"
+  - key: run-qwen3.6-35b-a3b-fp8-on-1-rtx-pro-5000-72g
+    sort: 60
+    name: "Qwen3.6-35B-A3B-FP8 (1 × RTX PRO 5000 72G, GPU 1)"
+    imageType: nvidia
+    model: "Qwen/Qwen3.6-35B-A3B-FP8"
+    description:
+      en: "Qwen3.6-35B-A3B-FP8 MoE model with 35B total and 3B active parameters on GPU 1 of a dual RTX PRO 5000 72G host"
+      es-es: "Modelo MoE Qwen3.6-35B-A3B-FP8 con 35B parámetros totales y 3B activos en la GPU 1 de un equipo con dos RTX PRO 5000 de 72G"
+      ja: "35B 総パラメータ・3B アクティブの MoE モデル Qwen3.6-35B-A3B-FP8 を、RTX PRO 5000 72G を 2 基搭載したマシンの GPU 1 で実行"
+      ko: "35B 전체 · 3B 활성 파라미터의 MoE 모델 Qwen3.6-35B-A3B-FP8를 RTX PRO 5000 72G 2장 구성에서 GPU 1에서 실행"
+      ms: "Model MoE Qwen3.6-35B-A3B-FP8 dengan 35B parameter keseluruhan dan 3B aktif pada GPU 1 dalam hos dua RTX PRO 5000 72G"
+      pt-br: "Modelo MoE Qwen3.6-35B-A3B-FP8 com 35B parâmetros totais e 3B ativos na GPU 1 de um host com duas RTX PRO 5000 de 72G"
+      ru: "MoE-модель Qwen3.6-35B-A3B-FP8 с 35B общих и 3B активных параметров на GPU 1 в конфигурации с двумя RTX PRO 5000 72G"
+      tr: "35B toplam ve 3B aktif parametreli MoE modeli Qwen3.6-35B-A3B-FP8'yi iki RTX PRO 5000 72G bulunan sistemde GPU 1 üzerinde çalıştır"
+      zh-hant: "在雙 RTX PRO 5000 72G 主機的 GPU 1 上執行 Qwen3.6-35B-A3B-FP8 MoE 模型（35B 總參數、3B 啟動參數）"
+      zh: "在双 RTX PRO 5000 72G 主机的 GPU 1 上运行 Qwen3.6-35B-A3B-FP8 MoE 模型（35B 总参数、3B 激活参数）"
+  - key: run-glm-5.3-flash-on-4-rtx-pro-5000-72g
+    sort: 70
+    name: "GLM-5.3-Flash (4 × RTX PRO 5000 72G)"
+    imageType: nvidia
+    model: "zai-org/GLM-5.3-Flash"
+    description:
+      en: "Run GLM-5.3-Flash on four RTX PRO 5000 72G GPUs with expert parallelism, FP8 KV cache and low reasoning effort"
+      es-es: "Ejecuta GLM-5.3-Flash en cuatro GPU RTX PRO 5000 de 72G con paralelismo de expertos, caché KV FP8 y esfuerzo de razonamiento bajo"
+      ja: "4 基の RTX PRO 5000 72G で GLM-5.3-Flash を実行。エキスパート並列、FP8 KV キャッシュ、低い推論努力を使用"
+      ko: "RTX PRO 5000 72G 4장에서 전문가 병렬화, FP8 KV 캐시 및 낮은 추론 노력으로 GLM-5.3-Flash 실행"
+      ms: "Jalankan GLM-5.3-Flash pada empat RTX PRO 5000 72G dengan keselarian pakar, cache KV FP8 dan usaha penaakulan rendah"
+      pt-br: "Execute GLM-5.3-Flash em quatro RTX PRO 5000 de 72G com paralelismo de especialistas, cache KV FP8 e baixo esforço de raciocínio"
+      ru: "Запуск GLM-5.3-Flash на четырёх RTX PRO 5000 72G с параллелизмом экспертов, KV-кэшем FP8 и низким уровнем усилий рассуждения"
+      tr: "GLM-5.3-Flash'ı dört adet RTX PRO 5000 72G üzerinde uzman paralelliği, FP8 KV önbelleği ve düşük akıl yürütme çabası ile çalıştır"
+      zh-hant: "在四張 RTX PRO 5000 72G 上執行 GLM-5.3-Flash，啟用專家並行、FP8 KV 快取及低推理強度"
+      zh: "在四张 RTX PRO 5000 72G 上运行 GLM-5.3-Flash，启用专家并行、FP8 KV 缓存及低推理强度"
+  - key: run-deepseek-v4-flash-vision-exp-on-4-rtx-pro-5000-72g
+    sort: 80
+    name: "DeepSeek-V4-Flash-Vision-Exp (4 × RTX PRO 5000 72G)"
+    imageType: nvidia
+    model: "deepseek-ai/DeepSeek-V4-Flash-Vision-Exp"
+    description:
+      en: "Run DeepSeek-V4-Flash-Vision-Exp on four RTX PRO 5000 72G GPUs with expert parallelism, 256K context, FP8 KV cache and full-and-piecewise CUDA graphs"
+      es-es: "Ejecuta DeepSeek-V4-Flash-Vision-Exp en cuatro GPU RTX PRO 5000 de 72G con paralelismo de expertos, contexto de 256K, caché KV FP8 y gráficos CUDA completos y por partes"
+      ja: "4 基の RTX PRO 5000 72G で DeepSeek-V4-Flash-Vision-Exp を実行。エキスパート並列、256K コンテキスト、FP8 KV キャッシュ、FULL_AND_PIECEWISE の CUDA グラフを使用"
+      ko: "RTX PRO 5000 72G 4장에서 전문가 병렬화, 256K 컨텍스트, FP8 KV 캐시 및 FULL_AND_PIECEWISE CUDA 그래프로 DeepSeek-V4-Flash-Vision-Exp 실행"
+      ms: "Jalankan DeepSeek-V4-Flash-Vision-Exp pada empat RTX PRO 5000 72G dengan keselarian pakar, konteks 256K, cache KV FP8 dan graf CUDA penuh-dan-berasingan"
+      pt-br: "Execute DeepSeek-V4-Flash-Vision-Exp em quatro RTX PRO 5000 de 72G com paralelismo de especialistas, contexto de 256K, cache KV FP8 e grafos CUDA completos e por partes"
+      ru: "Запуск DeepSeek-V4-Flash-Vision-Exp на четырёх RTX PRO 5000 72G с параллелизмом экспертов, контекстом 256K, FP8 KV-кэшем и CUDA-графами FULL_AND_PIECEWISE"
+      tr: "DeepSeek-V4-Flash-Vision-Exp'yi dört adet RTX PRO 5000 72G üzerinde uzman paralelliği, 256K bağlam, FP8 KV önbelleği ve FULL_AND_PIECEWISE CUDA grafikleri ile çalıştır"
+      zh-hant: "在四張 RTX PRO 5000 72G 上執行 DeepSeek-V4-Flash-Vision-Exp，啟用專家並行、256K 上下文、FP8 KV 快取及 FULL_AND_PIECEWISE CUDA 圖"
+      zh: "在四张 RTX PRO 5000 72G 上运行 DeepSeek-V4-Flash-Vision-Exp，启用专家并行、256K 上下文、FP8 KV 缓存及 FULL_AND_PIECEWISE CUDA 图"
+  - key: run-qwen3.8-flash-next-nvfp4-on-4-rtx-pro-5000-72g
+    sort: 90
+    name: "Qwen3.8-Flash-Next-NVFP4 (4 × RTX PRO 5000 72G)"
+    imageType: nvidia
+    model: "nvidia/Qwen3.8-Flash-Next-NVFP4"
+    description:
+      en: "Qwen3.8-Flash-Next-NVFP4 MoE model with 125B total and 6B active parameters on four RTX PRO 5000 72G GPUs, with expert parallelism and FP8 KV cache"
+      es-es: "Modelo MoE Qwen3.8-Flash-Next-NVFP4 con 125B parámetros totales y 6B activos en cuatro GPU RTX PRO 5000 de 72G, con paralelismo de expertos y caché KV FP8"
+      ja: "125B 総パラメータ・6B アクティブの MoE モデル Qwen3.8-Flash-Next-NVFP4 を 4 基の RTX PRO 5000 72G で実行。エキスパート並列、FP8 KV キャッシュを使用"
+      ko: "125B 전체 · 6B 활성 파라미터의 MoE 모델 Qwen3.8-Flash-Next-NVFP4를 RTX PRO 5000 72G 4장에서 전문가 병렬화, FP8 KV 캐시로 실행"
+      ms: "Model MoE Qwen3.8-Flash-Next-NVFP4 dengan 125B parameter keseluruhan dan 6B aktif pada empat RTX PRO 5000 72G dengan keselarian pakar dan cache KV FP8"
+      pt-br: "Modelo MoE Qwen3.8-Flash-Next-NVFP4 com 125B parâmetros totais e 6B ativos em quatro RTX PRO 5000 de 72G com paralelismo de especialistas e cache KV FP8"
+      ru: "MoE-модель Qwen3.8-Flash-Next-NVFP4 с 125B общих и 6B активных параметров на четырёх RTX PRO 5000 72G с параллелизмом экспертов и KV-кэшем FP8"
+      tr: "125B toplam ve 6B aktif parametreli MoE modeli Qwen3.8-Flash-Next-NVFP4'yi dört adet RTX PRO 5000 72G üzerinde uzman paralelliği ve FP8 KV önbelleği ile çalıştır"
+      zh-hant: "在四張 RTX PRO 5000 72G 上執行 Qwen3.8-Flash-Next-NVFP4 MoE 模型（125B 總參數、6B 啟動參數），啟用專家並行及 FP8 KV 快取"
+      zh: "在四张 RTX PRO 5000 72G 上运行 Qwen3.8-Flash-Next-NVFP4 MoE 模型（125B 总参数、6B 激活参数），启用专家并行及 FP8 KV 缓存"
+  - key: run-qwen3.8-flash-next-w8a8-on-4-ascend-910b-64g
+    sort: 100
+    name: "Qwen3.8-Flash-Next-W8A8 (4 × Ascend 910B 64G)"
+    imageType: ascend
+    model: "Eco-Tech/Qwen3.8-Flash-Next-w8a8-mtp"
+    description:
+      en: "Run Qwen3.8-Flash-Next-W8A8 on 4 Ascend 910B NPUs with 64 GiB each, a 256K-token context window and Engram CPU offload"
+      es-es: "Ejecuta Qwen3.8-Flash-Next-W8A8 en 4 NPU Ascend 910B de 64 GiB cada una, con una ventana de contexto de 256K tokens y Engram en la memoria de la CPU"
+      ja: "各 64 GiB の Ascend 910B を 4 基使用して Qwen3.8-Flash-Next-W8A8 を実行。コンテキスト長は 256K トークンで、Engram を CPU にオフロード"
+      ko: "각각 64 GiB인 Ascend 910B NPU 4개에서 Qwen3.8-Flash-Next-W8A8 모델을 실행하며, 256K 토큰 컨텍스트와 Engram CPU 오프로딩을 사용"
+      ms: "Jalankan Qwen3.8-Flash-Next-W8A8 pada 4 NPU Ascend 910B dengan memori 64 GiB setiap satu, tetingkap konteks 256K token dan Engram dalam memori CPU"
+      pt-br: "Execute Qwen3.8-Flash-Next-W8A8 em 4 NPUs Ascend 910B de 64 GiB cada, com uma janela de contexto de 256K tokens e Engram na memória da CPU"
+      ru: "Запуск Qwen3.8-Flash-Next-W8A8 на 4 ускорителях Ascend 910B с памятью 64 ГиБ каждый, контекстным окном на 256K токенов и выгрузкой Engram в память CPU"
+      tr: "Qwen3.8-Flash-Next-W8A8 modelini her biri 64 GiB belleğe sahip 4 Ascend 910B NPU üzerinde 256K token bağlam penceresiyle çalıştır ve Engram verilerini CPU belleğine aktar"
+      zh-hant: "在四張昇騰 910B（每張 64 GiB）上執行 Qwen3.8-Flash-Next-W8A8，支援 256K token 的上下文長度，並將 Engram 卸載至 CPU"
+      zh: "在四张昇腾 910B（每张 64 GiB）上运行 Qwen3.8-Flash-Next-W8A8，支持 256K token 的上下文长度，并将 Engram 卸载至 CPU"
+  - key: run-qwen3.8-flash-next-w4a8-on-4-ascend-910b-64g
+    sort: 110
+    name: "Qwen3.8-Flash-Next-W4A8 (4 × Ascend 910B 64G)"
+    imageType: ascend
+    model: "Eco-Tech/Qwen3.8-Flash-Next-w4a8"
+    description:
+      en: "Run Qwen3.8-Flash-Next-W4A8 on 4 Ascend 910B NPUs with 64 GiB each, a 256K-token context window and Engram CPU offload"
+      es-es: "Ejecuta Qwen3.8-Flash-Next-W4A8 en 4 NPU Ascend 910B de 64 GiB cada una, con una ventana de contexto de 256K tokens y Engram en la memoria de la CPU"
+      ja: "各 64 GiB の Ascend 910B を 4 基使用して Qwen3.8-Flash-Next-W4A8 を実行。コンテキスト長は 256K トークンで、Engram を CPU にオフロード"
+      ko: "각각 64 GiB인 Ascend 910B NPU 4개에서 Qwen3.8-Flash-Next-W4A8 모델을 실행하며, 256K 토큰 컨텍스트와 Engram CPU 오프로딩을 사용"
+      ms: "Jalankan Qwen3.8-Flash-Next-W4A8 pada 4 NPU Ascend 910B dengan memori 64 GiB setiap satu, tetingkap konteks 256K token dan Engram dalam memori CPU"
+      pt-br: "Execute Qwen3.8-Flash-Next-W4A8 em 4 NPUs Ascend 910B de 64 GiB cada, com uma janela de contexto de 256K tokens e Engram na memória da CPU"
+      ru: "Запуск Qwen3.8-Flash-Next-W4A8 на 4 ускорителях Ascend 910B с памятью 64 ГиБ каждый, контекстным окном на 256K токенов и выгрузкой Engram в память CPU"
+      tr: "Qwen3.8-Flash-Next-W4A8 modelini her biri 64 GiB belleğe sahip 4 Ascend 910B NPU üzerinde 256K token bağlam penceresiyle çalıştır ve Engram verilerini CPU belleğine aktar"
+      zh-hant: "在四張昇騰 910B（每張 64 GiB）上執行 Qwen3.8-Flash-Next-W4A8，支援 256K token 的上下文長度，並將 Engram 卸載至 CPU"
+      zh: "在四张昇腾 910B（每张 64 GiB）上运行 Qwen3.8-Flash-Next-W4A8，支持 256K token 的上下文长度，并将 Engram 卸载至 CPU"
+  - key: run-deepseek-v4.1-flash-1017-w4a8-32k-on-8-ascend-910b-64g
+    sort: 120
+    name: "DeepSeek-V4.1-Flash-1017-W4A8 (32K context, 8 × Ascend 910B 64G)"
+    imageType: ascend
+    model: "Eco-Tech/DeepSeek-V4.1-Flash-1017-w4a8"
+    description:
+      en: "Run DeepSeek-V4.1-Flash-1017-W4A8 on 8 Ascend 910B NPUs with 64 GiB each, a 32K-token context window and Engram CPU offload"
+      es-es: "Ejecuta DeepSeek-V4.1-Flash-1017-W4A8 en 8 NPU Ascend 910B de 64 GiB cada una, con una ventana de contexto de 32K tokens y Engram en la memoria de la CPU"
+      ja: "各 64 GiB の Ascend 910B を 8 基使用して DeepSeek-V4.1-Flash-1017-W4A8 を実行。コンテキスト長は 32K トークンで、Engram を CPU にオフロード"
+      ko: "각각 64 GiB인 Ascend 910B NPU 8개에서 DeepSeek-V4.1-Flash-1017-W4A8 모델을 실행하며, 32K 토큰 컨텍스트와 Engram CPU 오프로딩을 사용"
+      ms: "Jalankan DeepSeek-V4.1-Flash-1017-W4A8 pada 8 NPU Ascend 910B dengan memori 64 GiB setiap satu, tetingkap konteks 32K token dan Engram dalam memori CPU"
+      pt-br: "Execute DeepSeek-V4.1-Flash-1017-W4A8 em 8 NPUs Ascend 910B de 64 GiB cada, com uma janela de contexto de 32K tokens e Engram na memória da CPU"
+      ru: "Запуск DeepSeek-V4.1-Flash-1017-W4A8 на 8 ускорителях Ascend 910B с памятью 64 ГиБ каждый, контекстным окном на 32K токенов и выгрузкой Engram в память CPU"
+      tr: "DeepSeek-V4.1-Flash-1017-W4A8 modelini her biri 64 GiB belleğe sahip 8 Ascend 910B NPU üzerinde 32K token bağlam penceresiyle çalıştır ve Engram verilerini CPU belleğine aktar"
+      zh-hant: "在八張昇騰 910B（每張 64 GiB）上執行 DeepSeek-V4.1-Flash-1017-W4A8，支援 32K token 的上下文長度，並將 Engram 卸載至 CPU"
+      zh: "在八张昇腾 910B（每张 64 GiB）上运行 DeepSeek-V4.1-Flash-1017-W4A8，支持 32K token 的上下文长度，并将 Engram 卸载至 CPU"
+  - key: run-deepseek-v4.1-flash-1017-w4a8-512k-on-8-ascend-910b-64g
+    sort: 130
+    name: "DeepSeek-V4.1-Flash-1017-W4A8 (512K context, 8 × Ascend 910B 64G)"
+    imageType: ascend
+    model: "Eco-Tech/DeepSeek-V4.1-Flash-1017-w4a8"
+    description:
+      en: "Run DeepSeek-V4.1-Flash-1017-W4A8 on 8 Ascend 910B NPUs with 64 GiB each, a 512K-token context window and Engram CPU offload"
+      es-es: "Ejecuta DeepSeek-V4.1-Flash-1017-W4A8 en 8 NPU Ascend 910B de 64 GiB cada una, con una ventana de contexto de 512K tokens y Engram en la memoria de la CPU"
+      ja: "各 64 GiB の Ascend 910B を 8 基使用して DeepSeek-V4.1-Flash-1017-W4A8 を実行。コンテキスト長は 512K トークンで、Engram を CPU にオフロード"
+      ko: "각각 64 GiB인 Ascend 910B NPU 8개에서 DeepSeek-V4.1-Flash-1017-W4A8 모델을 실행하며, 512K 토큰 컨텍스트와 Engram CPU 오프로딩을 사용"
+      ms: "Jalankan DeepSeek-V4.1-Flash-1017-W4A8 pada 8 NPU Ascend 910B dengan memori 64 GiB setiap satu, tetingkap konteks 512K token dan Engram dalam memori CPU"
+      pt-br: "Execute DeepSeek-V4.1-Flash-1017-W4A8 em 8 NPUs Ascend 910B de 64 GiB cada, com uma janela de contexto de 512K tokens e Engram na memória da CPU"
+      ru: "Запуск DeepSeek-V4.1-Flash-1017-W4A8 на 8 ускорителях Ascend 910B с памятью 64 ГиБ каждый, контекстным окном на 512K токенов и выгрузкой Engram в память CPU"
+      tr: "DeepSeek-V4.1-Flash-1017-W4A8 modelini her biri 64 GiB belleğe sahip 8 Ascend 910B NPU üzerinde 512K token bağlam penceresiyle çalıştır ve Engram verilerini CPU belleğine aktar"
+      zh-hant: "在八張昇騰 910B（每張 64 GiB）上執行 DeepSeek-V4.1-Flash-1017-W4A8，支援 512K token 的上下文長度，並將 Engram 卸載至 CPU"
+      zh: "在八张昇腾 910B（每张 64 GiB）上运行 DeepSeek-V4.1-Flash-1017-W4A8，支持 512K token 的上下文长度，并将 Engram 卸载至 CPU"
